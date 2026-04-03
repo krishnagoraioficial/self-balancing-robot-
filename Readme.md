@@ -6,14 +6,16 @@
 ![App](https://img.shields.io/badge/App-MIT_App_Inventor-green)
 
 ## Overview
-This repository contains the firmware for an app-controlled, two-wheeled self-balancing robot developed for the **e-Yantra Robotics Competition (eYRC) - Theme: KrishiBalancer**. 
+This repository contains the firmware for an app-controlled, two-wheeled self-balancing robot developed for the **e-Yantra Robotics Competition (eYRC 2025-2026) - Theme: KrishiBalancer**. 
 
 The system operates on the principles of an inverted pendulum, maintaining vertical equilibrium while executing external Bluetooth commands for movement, steering, and robotic arm manipulation (picking and placing objects).
 
 **Team ID:** 2183
-**Authors:** Krishna Gorai, Rahul Mahato, Uma Sankar Mahato
+**Authors:** Krishna Gorai(Lead), Rahul Mahato(Helped)
 
 **🎥 [Click here to watch the Video Demo of the robot balancing](https://www.youtube.com/watch?v=VVW-HuKgiSw)**
+
+**🎥 [Click here to watch the Final implementation of the robot balancing](https://youtu.be/3Z3nIQWW60Y?si=QJvgUfsLYJI2SBg8)**
 
 ## System Architecture & Control Logic
 The core stabilizing engine utilizes a **Cascaded Dual-PID Control System** to ensure smooth movement without compromising balance:
@@ -41,10 +43,10 @@ Navigation and task execution are handled by a custom Android app. The app sends
 * `V` / `v` - Buzzer On/Off
 
 ## Hardware Stack
-* **Microcontroller:** Arduino (Nano/Uno)
+* **Microcontroller:** Arduino (Nano)
 * **IMU:** MPU6050 (I2C)
-* **Motor Driver:** Dual H-Bridge (L298N / TB6612FNG)
-* **Motors & Sensors:** DC Gear Motors with Quadrature Encoders
+* **Motor Driver:** Dual H-Bridge (L298N)
+* **Motors & Sensors:** DC Gear Motors (N20) with Encoders
 * **Actuators:** 2x Servos (Arm Elevation & Gripper Actuation)
 
 ## Pin Mapping
